@@ -1,0 +1,11 @@
+# Implementation coverage and remaining rubric work
+
+This archive is a runnable, end-to-end baseline implementation, not a claim that every detailed subtask in the 100-mark brief has been completed. The supplied brief is unusually granular; the following high-mark details still need extending before representing the repository as fully rubric-complete:
+
+- Part B ETA: add the full 12+ run experiment matrix, exhaustive/randomised hyperparameter searches, complete linear rank/coefficients and regularisation analysis, RF OOB/permutation importances, XGBoost early-stopping comparison, distance-band/city residual analysis, and a full leakage register.
+- Part B cancellation: add XGBoost as a candidate, fold-level precision/recall/F1 and PR-AUC standard deviations, confusion-matrix hand assertions, decision-tree pruning/rules and root-Gini assertion, SHAP global/local explanations and raw-margin additivity assertions, and the complete five-order probability demonstration.
+- Part C: add the required K=2..7 Dunn table and PCA, detector sensitivity analysis, and executable item-based top-five recommender predictions using the specified neighbour formula.
+- Part D: the offline TF-IDF retrieval path is present. Extend it with BM25, reciprocal-rank fusion, optional cross-encoder reranking, the full 16-question/four-retriever rank table, OOS threshold sweep, ticket-triage prompt evaluation, 20 injection/benign cases, harmful-content tests, eight output-guard examples, judge rubric evaluation and human-versus-judge comparison. The current fallback does not invoke a generative LLM.
+- Part E: extend the release gates to enforce the full expected feature count and model metrics, add 200-request latency percentiles and 20 sanitized log examples, implement weather PSI and all drift details in the primary drift utility, and perform the exact five-city privacy/fairness documentation and Docker verification on the target machine. A basic city fairness and privacy inventory are included in the report.
+
+Do not claim the missing analyses were completed. The current generated metrics are real outputs from the included scripts; report placeholders and limitations should be updated only from reproducible code. The user must create their own Git commit history across the required calendar days and publish the public `main` branch.

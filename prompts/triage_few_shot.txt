@@ -1,0 +1,1 @@
+Classify the ticket into exactly one category and return JSON only. Examples: "rider has not reached" -> delivery_delay; "money back please" -> refund; "wrong dish received" -> wrong_item; "UPI debited but no order" -> payment_failure; "food was stale" -> food_quality; "cannot log in" -> account. Ticket: {ticket}
